@@ -39,6 +39,12 @@ Other points this log demonstrates:
   later `nextKeyHashes`.
 - **Cryptosuites:** `eddsa-jcs-2022`, `mldsa44-jcs-2024` and `mldsa65-jcs-2024`,
   each used only with its own key type.
+- **Verification methods** here use the long form `did:key:<mk>#<mk>`, as the
+  did:webvh v1.1 draft writes it. The later examples
+  ([upgrade](../webvh-upgrade/), [10 years](../webvh-v1-1-10y/)) use the
+  shorter `#vm` fragment for ML-DSA keys, from
+  [w3c-ccg/did-key-spec#78](https://github.com/w3c-ccg/did-key-spec/pull/78).
+  didwebvh-rs accepts both.
 
 ## Resolve it
 
