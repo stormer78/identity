@@ -58,6 +58,7 @@ The savings come from three changes:
 ```bash
 git clone -b feat/didwebvh-v1.1 https://github.com/decentralized-identity/didwebvh-rs
 cd didwebvh-rs
-cargo run --release --features experimental-v1_1 --example resolve -- \
+# the log is ~1.5 MB; the resolver's default download limit is 200 KB
+cargo run --release --features experimental-v1_1 --example resolve -- --max-size-kb 4000 \
   'did:webvh:QmbDfMQinXQRboEjBvDM75DSZH5cikhEsjXnAWjEbuZ79p:stormer78.github.io:identity:webvh-v1-1-10y'
 ```
